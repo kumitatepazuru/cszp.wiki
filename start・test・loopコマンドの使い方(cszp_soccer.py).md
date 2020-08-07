@@ -30,7 +30,7 @@ Hint: もし、以下のような表示がされたときは選手がリスト�
 
 ## 3.5.ファイルから選択
 
-Hint: もし、以下のような画面が表示された場合は画面のサイズが小さいので大きくするか、フォントの大きさを小さくしてください。![](usage2/usage5.png)
+Hint: もし、以下のような画面が表示された場合は画面のサイズが小さいので大きくするか、フォントの大きさを小さくしてください。![](https://kumitatepazuru.github.io/cszp/jp/usage2/usage5.png)
 
 ![](https://kumitatepazuru.github.io/cszp/jp/usage2/usage6.png)
 
